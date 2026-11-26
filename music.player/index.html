@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <div class="player">
+
+        <div class="cover">
+            <img id="cover" src="cover.jpg" alt="Album Cover">
+        </div> 
+
+        <div class="song-info">
+            <h2 id="song-title">MInecraft song</h2>
+            <p id="artist">Azizulloh</p>
+        </div>
+
+        <div class="progress-container">
+            <input type="range" id="progress" value="0" min="0" max="100">
+
+            <div class="time">
+                <span id="current-time">0:00</span>
+                <span id="duration">0:00</span>
+            </div>
+        </div>
+
+        <div class="controls">
+
+            <button id="prev">◀◀</button>
+
+            <button id="play">▶</button>
+
+            <button id="next">▶▶</button>
+
+        </div>
+
+        <audio id="audio"></audio>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+</body>
+</html>
